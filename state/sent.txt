@@ -21,5 +21,7 @@
 12 friday-telegram
 12 main-email
 12 main-telegram
+13 friday-email
+13 friday-telegram
 13 main-email
 13 main-telegram
