@@ -29,5 +29,7 @@
 14 friday-telegram
 14 main-email
 14 main-telegram
+15 friday-email
+15 friday-telegram
 15 main-email
 15 main-telegram
