@@ -3,6 +3,12 @@
 Weekly Fantasy Premier League advice for the owner's team "Vodka Juniors" (entry **3442422**) in the private H2H
 league "Fantasy PL 26/27" (**620050**, 18 friends). Python, no build step. IDs and Europe teams live in `config.json`.
 
+## Start here (any computer)
+Claude Code chat history is stored per computer, so a new session starts without past conversations. Read
+`notes/SEASON.md` first: the private season log (chips used, results, the owner's preferences). It is git-ignored and
+syncs only through Google Drive; if it's missing (e.g. a fresh git clone), ask the owner and rebuild it from the API
+(`entry/{id}/history/` has chips and points). Update it after every gameweek review.
+
 ## Commands
 ```bash
 pip install -r requirements.txt
