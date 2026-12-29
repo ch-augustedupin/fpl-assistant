@@ -41,5 +41,7 @@
 17 friday-telegram
 17 main-email
 17 main-telegram
+18 friday-email
+18 friday-telegram
 18 main-email
 18 main-telegram
